@@ -1,7 +1,7 @@
 ## User Wiki
 This wiki is written for developers. The WaveOS user wiki can be found at:
 
-https://github.com/unclehowell/WaveOS/Wiki/wiki
+https://github.com/unclehowell/Wiki/wiki
 
 ## API Documentation
 The server features built-in documentation courtesy of Swagger, allowing you to view methods, parameters and even test them in the browser to see what the responses look like. The Swagger UI can be accessed by opening the WaveOS Server dashboard and clicking "API" at the bottom of the page.
