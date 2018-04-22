@@ -2,8 +2,8 @@
 * [Wiki home](wiki)
 * [Assets](assets)
 
-### API Workflow
-* [Locating the Server](Locating-the-Server)
+### Pages
+* [start](start)
 * [Authentication](Authentication)
 * [Emby Connect](Emby_Connect)
 * [Browsing the Library](Browsing-the-Library)
