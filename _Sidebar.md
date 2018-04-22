@@ -1,5 +1,5 @@
 ### Menu
-* [Wiki home](wiki)
+* [Home Page](Home)
 * [Assets](assets)
 
 ### Pages
