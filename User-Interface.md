@@ -33,5 +33,5 @@ The spreadsheet will then autonomously do the following:
  - as the sheet is updated and maintained it will eventually become much more autonomous, intelligent and accurate. 
  - I believe it's possible to capture device data through analytics, feed it autonomously into this system and witness the design update itself to support the new device instantaneously. 
 
-maintaining style-sheets can be tedious  and so can supporting all the devices out there. 
-This spreadsheet is designed to simplim 
+
+Initial formula designed by/with Roy Stevenson
