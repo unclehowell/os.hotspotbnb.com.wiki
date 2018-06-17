@@ -29,5 +29,9 @@ The spreadsheet will then autonomously do the following:
  - during testing we can then see if the UI can see what devices it's on.
  - this is not fully autonomous yet, but could be with some more work on the Google Scripts back end. 
 
+ - this sheet is only to try to figure out a one-formula-for-all script.
+ - as the sheet is updated and maintained it will eventually become much more autonomous, intelligent and accurate. 
+ - I believe it's possible to capture device data through analytics, feed it autonomously into this system and witness the design update itself to support the new device instantaneously. 
+
 maintaining style-sheets can be tedious  and so can supporting all the devices out there. 
 This spreadsheet is designed to simplim 
